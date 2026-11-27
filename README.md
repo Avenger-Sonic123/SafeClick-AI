@@ -11,7 +11,9 @@ SafeClick AI is a student research project comparing three supervised machine le
 
 ## Research paper
 
-[Read the original research paper (Markdown transcription)](research_paper.md), completed July 30, 2026. This is a student research project, not a peer-reviewed publication.
+[Read the original research paper (PDF)](SafeClick%20AI_%20Comparing%20Machine%20Learning%20Models%20for%20Spam%20and%20Phishing-Style%20Message%20Detection%20%285%29.pdf) — completed July 30, 2026.
+
+A [Markdown transcription](research_paper.md) is also available for convenient reading on GitHub. This is a student research project, not a peer-reviewed publication.
 
 ## Dataset
 
