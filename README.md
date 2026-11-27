@@ -9,6 +9,10 @@ Comparing Machine Learning Models for Spam and Phishing-Style Message Detection
 
 SafeClick AI is a student research project comparing three supervised machine learning classifiers for spam detection, prioritizing spam recall to reduce missed spam messages.
 
+## Research paper
+
+[Read the original research paper (Markdown transcription)](research_paper.md), completed July 30, 2026. This is a student research project, not a peer-reviewed publication.
+
 ## Dataset
 
 The prepared dataset contains 5,341 messages: 4,591 ham and 750 spam, with no missing values or exact duplicate message texts.
